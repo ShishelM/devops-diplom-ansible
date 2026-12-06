@@ -1,0 +1,10 @@
+kube_version: v1.30.4
+kube_network_plugin: calico
+
+# Внешний IP master-1 для доступа к API кластера извне
+supplementary_addresses_in_ssl_keys:
+  - 62.84.113.137
+
+# Автоматическое сохранение kubeconfig локально
+kubeconfig_localhost: true
+kubectl_localhost: false
